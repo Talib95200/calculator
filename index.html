@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <style>
+        body {
+            background-color: #B39BCD;
+        }
+
+        .calculator {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding-top: 30px;
+        }
+
+        .calculator-sec {
+            background-color: white;
+            height: 450px;
+            width: 400px;
+            border-radius: 10px;
+            margin-top: 20px;
+            position: relative;
+            background-color: black;
+        }
+
+        .text {
+            text-align: center;
+            font-size: 40px;
+            font-weight: bold;
+            padding-bottom: 20px;
+            color:white;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+
+        .screen {
+            background-color: rgb(219, 216, 216);
+            height: 50px;
+            width: 345px;
+            position: absolute;
+            top: 20px;
+            left: 25px;
+            right: 25px;
+            border-radius: 10px;
+            text-align: right;
+            color: black;
+        }
+        #first{
+            font-size: 20px;
+        }
+        .button{
+
+            /* padding: 13px 27px; */
+            height:60px;
+            width: 80px;
+            font-size: 20px;
+            border-radius: 8px;
+        }
+        #button1{
+            position: absolute;
+            top:155px;
+            left:35px;
+        }
+        #button2{
+            position: absolute;
+            top:155px;
+            left:120px;
+        }
+        #button3{
+            position: absolute;
+            top:155px;
+            left:205px;
+        }
+        #button4{
+            position: absolute;
+            top:155px;
+            left:290px;
+            /* padding:13px 28.5px; */
+        }
+        #button5{
+            position: absolute;
+            top:225px;
+            left:35px;
+        }
+        #button6{
+            position: absolute;
+            top:225px;
+            left:120px;
+        }
+        #button7{
+            position: absolute;
+            top:225px;
+            left:205px;
+        }
+        #button8{
+            position: absolute;
+            top:225px;
+            left:290px;
+            /* padding:13px 27.5px; */
+        }
+        #button9{
+            position: absolute;
+            top:295px;
+            left:35px;
+        }
+        #button10{
+            position: absolute;
+            left:120px;
+            top:295px;
+        }
+        #button11{
+            position: absolute;
+            top:295px;
+            left:205px;
+        }
+        #button12{
+            position: absolute;
+            /* padding:13px 28px; */
+            top:295px;
+            left:290px;
+        }
+        #button13{
+            position: absolute;
+            top:365px;
+            left:35px;
+            background-color: #00B894;
+        }
+        #button14{
+            position: absolute;
+            top:365px;
+            left:120px;
+        }
+        #button15{
+            position: absolute;
+            top:365px;
+            left:205px;
+            /* padding: 13px 29.5px; */
+        }
+        #button16{
+            position: absolute;
+            top:365px;
+            left:290px;
+        }
+        #allclear{
+            position: absolute;
+            top: 95px;
+            left: 40px;
+            padding: 10px 50px;
+            font-size: 20px;
+            background-color:orange;
+            border: 0px;
+            border-radius: 3px;
+        }
+        #clear{
+            position: absolute;
+            top: 95px;
+            left: 260px;
+            padding: 10px 30px;
+            font-size: 20px;
+            background-color:orange;
+            border: 0px;
+            border-radius: 3px;
+        }
+        
+    </style>
+    <div class="calculator">
+        <span class="text">
+            CALCULATOR
+            <div class="calculator-sec">
+                <input class="screen"  id="first" readonly>
+                <button onclick="allclear()" id="allclear">All Clear</button>
+                <button onclick="clear()" id="clear">Clear</button>
+                <button onclick="but(7)" class="button" id="button1">7</button>
+                <button onclick="but(8)" class="button" id="button2">8</button>
+                <button onclick="but(9)" class="button" id="button3">9</button>
+                <button onclick="but('/')" class="button" id="button4">/</button>
+                <button onclick="but(4)" class="button" id="button5">4</button>
+                <button onclick="but(5)" class="button" id="button6">5</button>
+                <button onclick="but(6)" class="button" id="button7">6</button>
+                <button onclick="but('*')" class="button" id="button8">*</button>
+                <button onclick="but(1)" class="button" id="button9">1</button>
+                <button onclick="but(2)" class="button" id="button10">2</button>
+                <button onclick="but(3)" class="button" id="button11">3</button>
+                <button onclick="but('-')" class="button" id="button12">-</button>
+                <button onclick="submit1()" class="button" id="button13">=</button>
+                <button onclick="but(0)" class="button" id="button14">0</button>
+                <button onclick="but('.')" class="button" id="button15">.</button>
+                <button onclick="but('+')" class="button" id="button16">+</button>
+            </div>
+    </div>
+    </span>
+    <script>
+        first=document.getElementById('first')
+        function but(a){
+            first.value = first.value + a
+            
+        }
+
+function submit1(){
+    first.value = eval(first.value)
+}
+    function allclear(){
+        first.value=""
+    }
+
+    </script>
+</body>
+
+</html>
