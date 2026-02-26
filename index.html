@@ -61,6 +61,7 @@
             width: 80px;
             font-size: 20px;
             border-radius: 8px;
+            cursor:pointer
         }
         #button1{
             position: absolute;
@@ -156,8 +157,10 @@
             background-color:orange;
             border: 0px;
             border-radius: 3px;
+            cursor: pointer;
         }
         #clear{
+            cursor: pointer;
             position: absolute;
             top: 95px;
             left: 260px;
@@ -168,6 +171,7 @@
             border-radius: 3px;
         }
         
+        
     </style>
     <div class="calculator">
         <span class="text">
@@ -175,7 +179,7 @@
             <div class="calculator-sec">
                 <input class="screen"  id="first" readonly>
                 <button onclick="allclear()" id="allclear">All Clear</button>
-                <button onclick="clear()" id="clear">Clear</button>
+                <button onclick="clearOne()" id="clear">Clear</button>
                 <button onclick="but(7)" class="button" id="button1">7</button>
                 <button onclick="but(8)" class="button" id="button2">8</button>
                 <button onclick="but(9)" class="button" id="button3">9</button>
@@ -195,21 +199,28 @@
             </div>
     </div>
     </span>
-    <script>
-        first=document.getElementById('first')
-        function but(a){
-            first.value = first.value + a
-            
-        }
+   
 
-function submit1(){
-    first.value = eval(first.value)
-}
-    function allclear(){
-        first.value=""
+    <script>
+    first = document.getElementById('first')
+
+    function but(a){
+        first.value = first.value + a
     }
 
-    </script>
+    function submit1(){
+        first.value = eval(first.value)
+    }
+
+    function allclear(){
+        first.value = ""
+    }
+
+    function clearOne(){
+        first.value = first.value.slice(0, -1);
+    }
+</script>
+<u style="text-decoration-color: orange;">hello</u>
 </body>
 
 </html>
